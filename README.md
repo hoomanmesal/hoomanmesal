@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Hooman Mesalazar, backend engineer working in C# and .NET. Pixel-art portrait, with tags for C#, .NET 8, ASP.NET Core, EF Core, PostgreSQL and Docker. 430+ tests written." />
+<img src="assets/hero.svg" width="100%" alt="Hooman Mesalazar, backend engineer working in C# and .NET. Animated ASCII-art portrait, with tags for C#, .NET 8, ASP.NET Core, EF Core, PostgreSQL and Docker. 430+ tests written." />
 
 **Backend engineer** · Tehran, Iran · open to remote
 
